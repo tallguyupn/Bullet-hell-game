@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://i1tvdsv8u6cu"
-path="res://.godot/imported/Triangle-0003.png-ea40e2a99dda7f8f28f479ac68fc512e.ctex"
+uid="uid://cr4ihwgg6kh4q"
+path="res://.godot/imported/image0 (2).png-96f07b38a4ee1101ce9b193a2657c324.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Sprites/Triangle/Triangle-0003.png"
-dest_files=["res://.godot/imported/Triangle-0003.png-ea40e2a99dda7f8f28f479ac68fc512e.ctex"]
+source_file="res://Sprites/image0 (2).png"
+dest_files=["res://.godot/imported/image0 (2).png-96f07b38a4ee1101ce9b193a2657c324.ctex"]
 
 [params]
 

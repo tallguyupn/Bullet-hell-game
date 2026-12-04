@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://17cfc4v1vctf"
-path="res://.godot/imported/Square-0005.png-bd7291bb51564dcfc5623650841a6022.ctex"
+uid="uid://dgmdj5m7ybx1h"
+path="res://.godot/imported/image0 (1).png-e31d00ea9f121ec54c5b5fee2be41a4f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Sprites/Square/Square-0005.png"
-dest_files=["res://.godot/imported/Square-0005.png-bd7291bb51564dcfc5623650841a6022.ctex"]
+source_file="res://Sprites/enemy/image0 (1).png"
+dest_files=["res://.godot/imported/image0 (1).png-e31d00ea9f121ec54c5b5fee2be41a4f.ctex"]
 
 [params]
 

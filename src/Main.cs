@@ -4,6 +4,7 @@ using System;
 public partial class Main : Node2D
 {
 	private bool canMove = false;
+	private CanvasLayer _gameOverUi;
 	// Called when the node enters the scene tree for the first time.
 	public async override void _Ready()
 	{
@@ -12,6 +13,9 @@ public partial class Main : Node2D
 		var audio = GetNode<AudioStreamPlayer>("CanvasLayer/Get_ready");
 		var anim = GetNode<AnimationPlayer>("CanvasLayer/AnimationPlayer");
 		var music = GetNode<AudioStreamPlayer>("Music");
+		
+		_gameOverUi = GetNode<CanvasLayer>("GameOverUI");
+        _gameOverUi.Visible = false;
 
 		player.CanControl = false;
 		mob.CanMove = false;
@@ -28,4 +32,9 @@ public partial class Main : Node2D
 	public override void _Process(double delta)
 	{
 	}
+	public void ShowGameOver()
+    {
+        _gameOverUi.Visible = true;
+        GetTree().Paused = true;
+    }
 }

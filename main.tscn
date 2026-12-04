@@ -3,8 +3,10 @@
 [ext_resource type="PackedScene" uid="uid://bl87maolbmk4o" path="res://Player.tscn" id="1_0xm2m"]
 [ext_resource type="Script" uid="uid://c51adji2c8d3k" path="res://src/Main.cs" id="1_h2yge"]
 [ext_resource type="AudioStream" uid="uid://bos77g1xghqu0" path="res://music/Main_Menu.mp3" id="2_1bvp3"]
+[ext_resource type="Texture2D" uid="uid://cr4ihwgg6kh4q" path="res://Sprites/image0 (2).png" id="2_272bh"]
 [ext_resource type="PackedScene" uid="uid://cjroij4pmf7of" path="res://mob.tscn" id="2_h2yge"]
 [ext_resource type="AudioStream" uid="uid://dscd3irclnn33" path="res://music/Gameplay.mp3" id="5_lquwl"]
+[ext_resource type="PackedScene" uid="uid://dwfn5uciqqqqb" path="res://game_over.tscn" id="6_272bh"]
 
 [sub_resource type="Animation" id="Animation_h2yge"]
 length = 0.001
@@ -46,6 +48,11 @@ _data = {
 [node name="Main" type="Node2D" unique_id=1254064391]
 script = ExtResource("1_h2yge")
 
+[node name="Background" type="Sprite2D" parent="." unique_id=1501426185]
+position = Vector2(968, 564)
+scale = Vector2(1.7777776, 0.5697917)
+texture = ExtResource("2_272bh")
+
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=452337505]
 
 [node name="HealthLabel" type="Label" parent="CanvasLayer" unique_id=1048944502]
@@ -66,8 +73,10 @@ value = 100.0
 
 [node name="GetReadyLabel" type="Label" parent="CanvasLayer" unique_id=286801650]
 modulate = Color(1, 1, 1, 0)
-offset_right = 1920.0
-offset_bottom = 1069.0
+offset_left = 4.0
+offset_top = 38.0
+offset_right = 1924.0
+offset_bottom = 1107.0
 theme_override_font_sizes/font_size = 200
 text = "Get ready..."
 horizontal_alignment = 1
@@ -82,8 +91,11 @@ stream = ExtResource("2_1bvp3")
 [node name="Player" parent="." unique_id=1482051478 instance=ExtResource("1_0xm2m")]
 
 [node name="Mob" parent="." unique_id=1613022772 instance=ExtResource("2_h2yge")]
-position = Vector2(2, 0)
+position = Vector2(7, 59)
 
 [node name="Music" type="AudioStreamPlayer" parent="." unique_id=594263483]
 stream = ExtResource("5_lquwl")
 parameters/looping = true
+
+[node name="GameOverUI" parent="." unique_id=1444503301 instance=ExtResource("6_272bh")]
+visible = false

@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://dwfn5uciqqqqb"]
+
+[ext_resource type="Script" uid="uid://ptioqlpsog6t" path="res://src/GameOver.cs" id="1_y26ei"]
+
+[node name="GameOverUI" type="CanvasLayer" unique_id=1444503301]
+process_mode = 2
+script = ExtResource("1_y26ei")
+
+[node name="Label" type="Label" parent="." unique_id=1286387387]
+offset_left = 710.0
+offset_top = 46.0
+offset_right = 1188.0
+offset_bottom = 304.0
+
+[node name="RetryButton" type="Button" parent="." unique_id=93005832]
+process_mode = 2
+offset_left = 573.0
+offset_top = 108.0
+offset_right = 1411.0
+offset_bottom = 552.0
+theme_override_font_sizes/font_size = 185
+text = "Retry"
+
+[node name="MainMenuButton" type="Button" parent="." unique_id=853099982]
+process_mode = 2
+offset_left = 571.0
+offset_top = 557.0
+offset_right = 1408.0
+offset_bottom = 969.0
+
+[node name="Label2" type="Label" parent="." unique_id=735561135]
+offset_left = 569.0
+offset_top = 626.0
+offset_right = 1412.0
+offset_bottom = 991.0
+theme_override_font_sizes/font_size = 154
+text = "Main menu"
+
+[connection signal="pressed" from="RetryButton" to="." method="OnRetryButtonPressed"]
+[connection signal="pressed" from="MainMenuButton" to="." method="OnMain_menuButtonPressed"]

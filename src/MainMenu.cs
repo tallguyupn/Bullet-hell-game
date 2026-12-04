@@ -3,6 +3,7 @@ using System;
 
 public partial class MainMenu : Control
 {
+	
 	public override void _Ready()
 	{
 	    GetNode<Button>("VBoxContainer/PlayButton").Pressed += OnPlayButtonPressed;

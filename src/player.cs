@@ -101,9 +101,7 @@ public partial class Player : Area2D {
 
     private void Die()
     {
-        GD.Print("Player died!");
-
-        GetTree().ReloadCurrentScene();
+        game_over();
     }
 	  private void Shoot()
     {
@@ -118,5 +116,9 @@ public partial class Player : Area2D {
     	GetParent().AddChild(projectile);
 
     }
+	private void game_over()
+	{
+		GetNode<Main>("/root/Main").ShowGameOver();
+	}
 }
 

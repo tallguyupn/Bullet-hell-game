@@ -7,7 +7,7 @@ public partial class Mob : RigidBody2D
     [Export] private Marker2D FirePoint;
     [Export] private AnimatedSprite2D _sprite;
     [Export] public float MoveSpeed = 100f;
-    [Export] public int MaxHealth = 500;
+    [Export] public int MaxHealth = 400;
 
     private int _health;
     private float direction = 1f;
@@ -27,7 +27,6 @@ public partial class Mob : RigidBody2D
         shootTimer = rng.RandfRange(0.5f, 2f);
          _sprite = GetNode<AnimatedSprite2D>("AnimatedSprite2D");
 
-        _sprite.AnimationFinished += OnAnimationFinished;
         
         _health = MaxHealth;
         _healthBar = GetNode<ProgressBar>("../CanvasLayer/BossHealthBar");
@@ -90,8 +89,6 @@ public partial class Mob : RigidBody2D
         if (ProjectileScene == null || FirePoint == null)
         return;
 
-        _sprite.Play("shoot");
-
         var projectile = ProjectileScene.Instantiate<Projectile>();
 
         projectile.GlobalPosition = FirePoint.GlobalPosition;
@@ -100,13 +97,6 @@ public partial class Mob : RigidBody2D
 
         GetTree().CurrentScene.AddChild(projectile);
     } 
-    private void OnAnimationFinished()
-    {
-     if (_sprite.Animation == "shoot")
-         {
-         _sprite.Play("idle");
-        }
-    }
      public void TakeDamage(int amount)
     {
         _health -= amount;
@@ -122,6 +112,7 @@ public partial class Mob : RigidBody2D
     {
             _healthBar.Visible = false;
             QueueFree();
+            GetNode<Main>("/root/Main").ShowGameOver();
     }
 
 }
