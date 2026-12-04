@@ -2,30 +2,22 @@
 
 [ext_resource type="Script" uid="uid://rhrv1c4hue1r" path="res://src/Mob.cs" id="1_nokgg"]
 [ext_resource type="PackedScene" uid="uid://d0yahqxd7se2m" path="res://Projectile.tscn" id="2_p11y5"]
-[ext_resource type="Texture2D" uid="uid://17cfc4v1vctf" path="res://Sprites/Square/Square-0005.png" id="2_ubaqv"]
-[ext_resource type="Texture2D" uid="uid://ckuy1hthcbpb3" path="res://Sprites/Square/Square-0002.png" id="4_p11y5"]
+[ext_resource type="Texture2D" uid="uid://dgmdj5m7ybx1h" path="res://Sprites/enemy/image0 (1).png" id="3_ubaqv"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_ckepc"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("2_ubaqv")
+"texture": ExtResource("3_ubaqv")
 }],
 "loop": 1,
 "name": &"idle",
 "speed": 5.0
-}, {
-"frames": [{
-"duration": 1.5,
-"texture": ExtResource("4_p11y5")
-}],
-"loop": 0,
-"name": &"shoot",
-"speed": 5.0
 }]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_ckbex"]
-size = Vector2(324, 297.5)
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_grivq"]
+radius = 276.0
+height = 638.0
 
 [node name="Mob" type="RigidBody2D" unique_id=1613022772 node_paths=PackedStringArray("FirePoint", "_sprite")]
 z_index = 10
@@ -37,15 +29,18 @@ FirePoint = NodePath("FirePoint")
 _sprite = NodePath("AnimatedSprite2D")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1924345399]
-position = Vector2(1004, 206.75002)
-scale = Vector2(10.34375, 9.390626)
+position = Vector2(1003, 254)
+scale = Vector2(1.4384766, 1.1306155)
 sprite_frames = SubResource("SpriteFrames_ckepc")
 animation = &"idle"
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1154688469]
-position = Vector2(1002, 205)
-shape = SubResource("RectangleShape2D_ckbex")
-
 [node name="FirePoint" type="Marker2D" parent="." unique_id=224175814]
-position = Vector2(845, 358)
+position = Vector2(508, 176)
 rotation = 1.5707964
+
+[node name="Area2D" type="Area2D" parent="." unique_id=732892974 groups=["Enemy"]]
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1154688469]
+position = Vector2(990, 262)
+shape = SubResource("CapsuleShape2D_grivq")
