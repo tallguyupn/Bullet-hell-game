@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cjroij4pmf7of"]
 
 [ext_resource type="Script" uid="uid://rhrv1c4hue1r" path="res://src/Mob.cs" id="1_nokgg"]
-[ext_resource type="PackedScene" uid="uid://d0yahqxd7se2m" path="res://Projectile.tscn" id="2_p11y5"]
+[ext_resource type="Texture2D" uid="uid://lpg4mr7icmyh" path="res://Sprites/Rhombus/Rhombus-0007.png" id="3_p11y5"]
 [ext_resource type="Texture2D" uid="uid://dgmdj5m7ybx1h" path="res://Sprites/enemy/image0 (1).png" id="3_ubaqv"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_ckepc"]
@@ -16,31 +16,37 @@ animations = [{
 }]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_grivq"]
-radius = 276.0
-height = 638.0
+radius = 199.0
+height = 456.0
 
 [node name="Mob" type="RigidBody2D" unique_id=1613022772 node_paths=PackedStringArray("FirePoint", "_sprite")]
 z_index = 10
 gravity_scale = 0.0
 lock_rotation = true
 script = ExtResource("1_nokgg")
-ProjectileScene = ExtResource("2_p11y5")
 FirePoint = NodePath("FirePoint")
 _sprite = NodePath("AnimatedSprite2D")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1924345399]
-position = Vector2(1003, 254)
-scale = Vector2(1.4384766, 1.1306155)
+position = Vector2(1000, 200)
+scale = Vector2(0.75, 0.75)
 sprite_frames = SubResource("SpriteFrames_ckepc")
 animation = &"idle"
 
+[node name="Rotater" type="Node2D" parent="." unique_id=1437344383]
+position = Vector2(1000, 200)
+
+[node name="Sprite2D" type="Sprite2D" parent="Rotater" unique_id=1526887899]
+texture = ExtResource("3_p11y5")
+
 [node name="FirePoint" type="Marker2D" parent="." unique_id=224175814]
-position = Vector2(508, 176)
+position = Vector2(1016, 197)
 rotation = 1.5707964
 
 [node name="Area2D" type="Area2D" parent="." unique_id=732892974 groups=["Enemy"]]
+position = Vector2(1000, 200)
+scale = Vector2(0.75, 0.75)
 collision_mask = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1154688469]
-position = Vector2(990, 262)
 shape = SubResource("CapsuleShape2D_grivq")
