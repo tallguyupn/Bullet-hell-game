@@ -1,11 +1,11 @@
 [gd_scene format=3 uid="uid://b3cacofv0w78w"]
 
-[ext_resource type="PackedScene" uid="uid://bl87maolbmk4o" path="res://Player.tscn" id="1_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://bl87maolbmk4o" path="res://player.tscn" id="1_0xm2m"]
 [ext_resource type="Script" uid="uid://c51adji2c8d3k" path="res://src/Main.cs" id="1_h2yge"]
-[ext_resource type="AudioStream" uid="uid://bos77g1xghqu0" path="res://music/Main_Menu.mp3" id="2_1bvp3"]
+[ext_resource type="AudioStream" uid="uid://c65t121ucuaag" path="res://music/Main_Menu.mp3" id="2_1bvp3"]
 [ext_resource type="Texture2D" uid="uid://cr4ihwgg6kh4q" path="res://Sprites/image0 (2).png" id="2_272bh"]
 [ext_resource type="PackedScene" uid="uid://cjroij4pmf7of" path="res://mob.tscn" id="2_h2yge"]
-[ext_resource type="AudioStream" uid="uid://dscd3irclnn33" path="res://music/Gameplay.mp3" id="5_lquwl"]
+[ext_resource type="AudioStream" uid="uid://ppu5hkdekh8t" path="res://music/Gameplay.mp3" id="5_lquwl"]
 [ext_resource type="PackedScene" uid="uid://dwfn5uciqqqqb" path="res://game_over.tscn" id="6_272bh"]
 
 [sub_resource type="Animation" id="Animation_h2yge"]

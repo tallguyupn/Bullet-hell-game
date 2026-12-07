@@ -28,13 +28,15 @@ script = ExtResource("1_kne1u")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2110599085]
 position = Vector2(2, -30.00002)
-scale = Vector2(0.39355475, 0.3564453)
+scale = Vector2(0.344, 0.305)
 sprite_frames = SubResource("SpriteFrames_ckepc")
 animation = &"walk"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1639968332]
 position = Vector2(3, -23)
+scale = Vector2(0.344, 0.305)
 shape = SubResource("CapsuleShape2D_iex0n")
 
 [node name="ProjectileSpawn" type="Marker2D" parent="." unique_id=1000088462]
 position = Vector2(-271, -200)
+scale = Vector2(0.344, 0.305)

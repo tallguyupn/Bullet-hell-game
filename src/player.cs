@@ -1,8 +1,9 @@
 using Godot;
 using System.Threading.Tasks;
+
 public partial class Player : Area2D {
 	[Export] public int Speed { get; set; } = 400; //Speed of the player in pixels per second
-	[Export] public int MaxHealth = 3;
+	[Export] public int MaxHealth = 5;
 	[Export] public float InvincibilityTime = 1.0f;
 	public Vector2 ScreenSize; //Size of the game window
 
