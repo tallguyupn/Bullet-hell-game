@@ -48,7 +48,7 @@ public partial class Mob : RigidBody2D
         ShootTimer.Timeout += OnShootTimerTimeout;
         //_sprite = GetNode<AnimatedSprite2D>("AnimatedSprite2D");
         
-        GD.Print(moveTimer +" "+ shootTimer);
+        //GD.Print(moveTimer +" "+ shootTimer);
 
         //_sprite.AnimationFinished += OnAnimationFinished;
         
@@ -61,8 +61,8 @@ public partial class Mob : RigidBody2D
         GD.Print("Rotater found");*/
         Rotater = GetNodeOrNull<Node2D>("Rotater");
 
-        GD.Print("Rotater found? " + (Rotater != null));
-        GD.Print("Rotater parent: " + Rotater.GetParent().Name);
+        //GD.Print("Rotater found? " + (Rotater != null));
+        //GD.Print("Rotater parent: " + Rotater.GetParent().Name);
     }
     public override void _Process(double delta){
         if (Rotater == null){
@@ -74,13 +74,13 @@ public partial class Mob : RigidBody2D
         float NewRotation = Rotater.RotationDegrees + RotateSpeed * (float)delta;
         //Rotater.GlobalPosition = GlobalPosition; // Keep the Rotater at the same position as the mob
         Rotater.RotationDegrees = (NewRotation +360) % 360; // Keep rotation between 0 and 360 degrees
-        GD.Print("Mob: " + GlobalPosition);
-        GD.Print("Rotater: " + Rotater.GlobalPosition);
+        //GD.Print("Mob: " + GlobalPosition);
+        //GD.Print("Rotater: " + Rotater.GlobalPosition);
     }
 
             private void OnShootTimerTimeout(){
-                GD.Print("OnShootTimerTimeout called");
-                GD.Print("Children count: " + Rotater.GetChildCount());
+                //GD.Print("OnShootTimerTimeout called");
+                //GD.Print("Children count: " + Rotater.GetChildCount());
                 foreach (Node child in Rotater.GetChildren()){ // Loop through each spawn point
 
                 Node2D SpawnPoint = child as Node2D; 
@@ -137,17 +137,17 @@ public partial class Mob : RigidBody2D
     
     public async Task Attack()
     {
-        GD.Print("Attack method called");
+        //GD.Print("Attack method called");
         int PatternNumber;
         WhichBulletPattern(out PatternNumber);
-        GD.Print("Pattern Number: " + PatternNumber);
+        //GD.Print("Pattern Number: " + PatternNumber);
 
-        GD.Print("_attacking before check: " + _attacking);
+        //GD.Print("_attacking before check: " + _attacking);
         if (_attacking)
             return;
 
         _attacking = true;
-        GD.Print("_attacking set to true");
+        //GD.Print("_attacking set to true");
 
 
         // chooses the ullet pattern 
@@ -166,7 +166,7 @@ public partial class Mob : RigidBody2D
                 SpawnPoint.Rotation = Pos.Angle();
 
                 Rotater.AddChild(SpawnPoint);
-                GD.Print("Spawn point added");
+                //GD.Print("Spawn point added");
             }
             ShootTimer.WaitTime = ShooterTimerWaitTime;
             ShootTimer.Start();
