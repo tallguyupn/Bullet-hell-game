@@ -8,6 +8,10 @@
 [ext_resource type="AudioStream" uid="uid://ppu5hkdekh8t" path="res://music/Gameplay.mp3" id="5_lquwl"]
 [ext_resource type="PackedScene" uid="uid://dwfn5uciqqqqb" path="res://game_over.tscn" id="6_272bh"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nlkkf"]
+bg_color = Color(0.18924649, 0, 0.0004975356, 1)
+corner_detail = 20
+
 [sub_resource type="Animation" id="Animation_h2yge"]
 length = 0.001
 tracks/0/type = "value"
@@ -49,8 +53,9 @@ _data = {
 script = ExtResource("1_h2yge")
 
 [node name="Background" type="Sprite2D" parent="." unique_id=1501426185]
-position = Vector2(968, 564)
-scale = Vector2(1.7777776, 0.5697917)
+position = Vector2(966.27374, 552.64777)
+rotation = 1.5707964
+scale = Vector2(1.0717642, 1.0717645)
 texture = ExtResource("2_272bh")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=452337505]
@@ -61,14 +66,17 @@ offset_top = 21.0
 offset_right = 439.0
 offset_bottom = 221.0
 theme_override_font_sizes/font_size = 91
-text = "Health: 3"
+text = "Health: 5"
 
 [node name="BossHealthBar" type="ProgressBar" parent="CanvasLayer" unique_id=1883126947]
-offset_left = 1785.0
-offset_top = -13.0
-offset_right = 1789.0
-offset_bottom = 126.0
-theme_override_font_sizes/font_size = 99
+modulate = Color(1, 0.47000003, 0.47000003, 1)
+offset_left = 1594.0
+offset_top = 20.0
+offset_right = 1873.0
+offset_bottom = 159.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 100
+theme_override_styles/background = SubResource("StyleBoxFlat_nlkkf")
 value = 100.0
 
 [node name="GetReadyLabel" type="Label" parent="CanvasLayer" unique_id=286801650]

@@ -1,7 +1,176 @@
 [gd_scene format=3 uid="uid://cct2eud3q3ppy"]
 
 [ext_resource type="Script" uid="uid://ct1r4dkbwcomc" path="res://src/MainMenu.cs" id="1_06t4h"]
-[ext_resource type="AudioStream" uid="uid://vonnm0yw7dpg" path="res://music/Main_Menu_Real.mp3" id="2_7vrkn"]
+[ext_resource type="AudioStream" uid="uid://dnuaarm5nomq5" path="res://music/Main_Menu_Real.mp3" id="2_7vrkn"]
+[ext_resource type="Texture2D" uid="uid://cr4ihwgg6kh4q" path="res://Sprites/image0 (2).png" id="2_glbon"]
+[ext_resource type="Texture2D" uid="uid://dgmdj5m7ybx1h" path="res://Sprites/enemy/image0 (1).png" id="4_nlkkf"]
+[ext_resource type="Texture2D" uid="uid://cfvddxq45xi37" path="res://Sprites/Player/image0(1).png" id="5_qe12f"]
+
+[sub_resource type="FontFile" id="FontFile_c6foi"]
+cache/0/variation_coordinates = {}
+cache/0/face_index = 0
+cache/0/embolden = 0.0
+cache/0/transform = Transform2D(1, 0, 0, 1, 0, 0)
+cache/0/spacing_top = 0
+cache/0/spacing_bottom = 0
+cache/0/spacing_space = 0
+cache/0/spacing_glyph = 0
+cache/0/baseline_offset = 0.0
+cache/0/16/0/ascent = 0.0
+cache/0/16/0/descent = 0.0
+cache/0/16/0/underline_position = 0.0
+cache/0/16/0/underline_thickness = 0.0
+cache/0/16/0/scale = 1.0
+cache/0/200/0/ascent = 0.0
+cache/0/200/0/descent = 0.0
+cache/0/200/0/underline_position = 0.0
+cache/0/200/0/underline_thickness = 0.0
+cache/0/200/0/scale = 1.0
+cache/0/203/0/ascent = 0.0
+cache/0/203/0/descent = 0.0
+cache/0/203/0/underline_position = 0.0
+cache/0/203/0/underline_thickness = 0.0
+cache/0/203/0/scale = 1.0
+cache/0/204/0/ascent = 0.0
+cache/0/204/0/descent = 0.0
+cache/0/204/0/underline_position = 0.0
+cache/0/204/0/underline_thickness = 0.0
+cache/0/204/0/scale = 1.0
+cache/0/205/0/ascent = 0.0
+cache/0/205/0/descent = 0.0
+cache/0/205/0/underline_position = 0.0
+cache/0/205/0/underline_thickness = 0.0
+cache/0/205/0/scale = 1.0
+cache/0/206/0/ascent = 0.0
+cache/0/206/0/descent = 0.0
+cache/0/206/0/underline_position = 0.0
+cache/0/206/0/underline_thickness = 0.0
+cache/0/206/0/scale = 1.0
+cache/0/207/0/ascent = 0.0
+cache/0/207/0/descent = 0.0
+cache/0/207/0/underline_position = 0.0
+cache/0/207/0/underline_thickness = 0.0
+cache/0/207/0/scale = 1.0
+cache/0/208/0/ascent = 0.0
+cache/0/208/0/descent = 0.0
+cache/0/208/0/underline_position = 0.0
+cache/0/208/0/underline_thickness = 0.0
+cache/0/208/0/scale = 1.0
+cache/0/209/0/ascent = 0.0
+cache/0/209/0/descent = 0.0
+cache/0/209/0/underline_position = 0.0
+cache/0/209/0/underline_thickness = 0.0
+cache/0/209/0/scale = 1.0
+cache/0/210/0/ascent = 0.0
+cache/0/210/0/descent = 0.0
+cache/0/210/0/underline_position = 0.0
+cache/0/210/0/underline_thickness = 0.0
+cache/0/210/0/scale = 1.0
+cache/0/211/0/ascent = 0.0
+cache/0/211/0/descent = 0.0
+cache/0/211/0/underline_position = 0.0
+cache/0/211/0/underline_thickness = 0.0
+cache/0/211/0/scale = 1.0
+cache/0/212/0/ascent = 0.0
+cache/0/212/0/descent = 0.0
+cache/0/212/0/underline_position = 0.0
+cache/0/212/0/underline_thickness = 0.0
+cache/0/212/0/scale = 1.0
+cache/0/213/0/ascent = 0.0
+cache/0/213/0/descent = 0.0
+cache/0/213/0/underline_position = 0.0
+cache/0/213/0/underline_thickness = 0.0
+cache/0/213/0/scale = 1.0
+cache/0/214/0/ascent = 0.0
+cache/0/214/0/descent = 0.0
+cache/0/214/0/underline_position = 0.0
+cache/0/214/0/underline_thickness = 0.0
+cache/0/214/0/scale = 1.0
+cache/0/215/0/ascent = 0.0
+cache/0/215/0/descent = 0.0
+cache/0/215/0/underline_position = 0.0
+cache/0/215/0/underline_thickness = 0.0
+cache/0/215/0/scale = 1.0
+cache/0/216/0/ascent = 0.0
+cache/0/216/0/descent = 0.0
+cache/0/216/0/underline_position = 0.0
+cache/0/216/0/underline_thickness = 0.0
+cache/0/216/0/scale = 1.0
+cache/0/217/0/ascent = 0.0
+cache/0/217/0/descent = 0.0
+cache/0/217/0/underline_position = 0.0
+cache/0/217/0/underline_thickness = 0.0
+cache/0/217/0/scale = 1.0
+cache/0/218/0/ascent = 0.0
+cache/0/218/0/descent = 0.0
+cache/0/218/0/underline_position = 0.0
+cache/0/218/0/underline_thickness = 0.0
+cache/0/218/0/scale = 1.0
+cache/0/219/0/ascent = 0.0
+cache/0/219/0/descent = 0.0
+cache/0/219/0/underline_position = 0.0
+cache/0/219/0/underline_thickness = 0.0
+cache/0/219/0/scale = 1.0
+cache/0/220/0/ascent = 0.0
+cache/0/220/0/descent = 0.0
+cache/0/220/0/underline_position = 0.0
+cache/0/220/0/underline_thickness = 0.0
+cache/0/220/0/scale = 1.0
+cache/0/221/0/ascent = 0.0
+cache/0/221/0/descent = 0.0
+cache/0/221/0/underline_position = 0.0
+cache/0/221/0/underline_thickness = 0.0
+cache/0/221/0/scale = 1.0
+cache/0/222/0/ascent = 0.0
+cache/0/222/0/descent = 0.0
+cache/0/222/0/underline_position = 0.0
+cache/0/222/0/underline_thickness = 0.0
+cache/0/222/0/scale = 1.0
+cache/0/223/0/ascent = 0.0
+cache/0/223/0/descent = 0.0
+cache/0/223/0/underline_position = 0.0
+cache/0/223/0/underline_thickness = 0.0
+cache/0/223/0/scale = 1.0
+cache/0/224/0/ascent = 0.0
+cache/0/224/0/descent = 0.0
+cache/0/224/0/underline_position = 0.0
+cache/0/224/0/underline_thickness = 0.0
+cache/0/224/0/scale = 1.0
+cache/0/225/0/ascent = 0.0
+cache/0/225/0/descent = 0.0
+cache/0/225/0/underline_position = 0.0
+cache/0/225/0/underline_thickness = 0.0
+cache/0/225/0/scale = 1.0
+cache/0/226/0/ascent = 0.0
+cache/0/226/0/descent = 0.0
+cache/0/226/0/underline_position = 0.0
+cache/0/226/0/underline_thickness = 0.0
+cache/0/226/0/scale = 1.0
+cache/0/227/0/ascent = 0.0
+cache/0/227/0/descent = 0.0
+cache/0/227/0/underline_position = 0.0
+cache/0/227/0/underline_thickness = 0.0
+cache/0/227/0/scale = 1.0
+cache/0/228/0/ascent = 0.0
+cache/0/228/0/descent = 0.0
+cache/0/228/0/underline_position = 0.0
+cache/0/228/0/underline_thickness = 0.0
+cache/0/228/0/scale = 1.0
+cache/0/229/0/ascent = 0.0
+cache/0/229/0/descent = 0.0
+cache/0/229/0/underline_position = 0.0
+cache/0/229/0/underline_thickness = 0.0
+cache/0/229/0/scale = 1.0
+cache/0/230/0/ascent = 0.0
+cache/0/230/0/descent = 0.0
+cache/0/230/0/underline_position = 0.0
+cache/0/230/0/underline_thickness = 0.0
+cache/0/230/0/scale = 1.0
+cache/0/231/0/ascent = 0.0
+cache/0/231/0/descent = 0.0
+cache/0/231/0/underline_position = 0.0
+cache/0/231/0/underline_thickness = 0.0
+cache/0/231/0/scale = 1.0
 
 [node name="MainMenu" type="Control" unique_id=1734847243]
 layout_mode = 3
@@ -10,22 +179,30 @@ offset_right = 40.0
 offset_bottom = 40.0
 script = ExtResource("1_06t4h")
 
+[node name="Background" type="Sprite2D" parent="." unique_id=1481884421]
+position = Vector2(965.0137, 527.5077)
+rotation = 1.5707964
+scale = Vector2(1.0972555, 1.0972555)
+texture = ExtResource("2_glbon")
+
 [node name="MainMenuMusic" type="AudioStreamPlayer2D" parent="." unique_id=1807615951]
 stream = ExtResource("2_7vrkn")
 volume_db = 10.478
 autoplay = true
+parameters/looping = true
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=878438438]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = -2.624
 anchor_top = -2.486
-anchor_right = -2.624
+anchor_right = 0.174
 anchor_bottom = -2.486
-offset_left = 652.96
-offset_top = 118.44
-offset_right = 1652.96
-offset_bottom = 1149.44
+offset_left = 731.96
+offset_top = 385.44
+offset_right = 1731.9601
+offset_bottom = 1416.44
+scale = Vector2(0.71, 0.71)
 metadata/_edit_group_ = true
 
 [node name="Label" type="Label" parent="VBoxContainer" unique_id=757947735]
@@ -43,5 +220,27 @@ custom_minimum_size = Vector2(800, 500)
 layout_mode = 2
 theme_override_font_sizes/font_size = 170
 text = "Quit"
+
+[node name="Label" type="Label" parent="." unique_id=1357966892]
+layout_mode = 0
+offset_left = 627.0
+offset_top = -30.0
+offset_right = 1388.0
+offset_bottom = 277.0
+theme_override_fonts/font = SubResource("FontFile_c6foi")
+theme_override_font_sizes/font_size = 230
+text = "Rockyt"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Rockyt" type="Sprite2D" parent="." unique_id=583819036]
+position = Vector2(1754.5, 408.5)
+scale = Vector2(0.7597656, 0.7597656)
+texture = ExtResource("4_nlkkf")
+
+[node name="Admiral Mittens" type="Sprite2D" parent="." unique_id=864115453]
+position = Vector2(122, 908)
+scale = Vector2(0.46484375, 0.46484375)
+texture = ExtResource("5_qe12f")
 
 [connection signal="pressed" from="VBoxContainer/PlayButton" to="." method="_on_play_button_pressed"]

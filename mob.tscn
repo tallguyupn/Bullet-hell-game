@@ -16,7 +16,7 @@ animations = [{
 }]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_grivq"]
-radius = 199.0
+radius = 221.33337
 height = 456.0
 
 [node name="Mob" type="RigidBody2D" unique_id=1613022772 node_paths=PackedStringArray("FirePoint", "_sprite")]

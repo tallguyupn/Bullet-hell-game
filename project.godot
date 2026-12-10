@@ -13,12 +13,12 @@ config_version=5
 config/name="Bullet-hell-game"
 run/main_scene="uid://cct2eud3q3ppy"
 config/features=PackedStringArray("4.7", "C#", "GL Compatibility")
-config/icon="res://icon.svg"
 
 [display]
 
 window/size/viewport_width=1920
 window/size/viewport_height=1080
+window/size/mode=3
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 
